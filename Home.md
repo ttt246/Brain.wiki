@@ -1,5 +1,7 @@
 # Welcome to the RisingBrain Wiki 🌍️
 
+![](https://github.com/ttt246/Brain/blob/main/Brain/assets/img/logo.png)
+
 **Greetings, tech explorers!** 🚀 You've landed on the home wiki page of **RisingBrain**, where the future of operating systems is being penned.
 
 ## What is RisingBrain? 🧐
