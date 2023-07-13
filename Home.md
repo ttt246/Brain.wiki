@@ -44,7 +44,7 @@ So, buckle up dear user, Rise above the ordinary with **RisingBrain** and experi
 Life with **RisingBrain**? It's like having a simultaneous interpreter, personal secretary, and undercover superhero, rolled into one on your phone! Excited yet? 
 We sure are! Hang on tight, it's going to be a wild ride to the future of OS!
 
-Hang around our [Getting Started](https://slickgpt.vercel.app/link-to-page) page to embark on your **RisingBrain** journey, and don't forget to buckle that metaphorical seatbelt, because we're in for a thrilling journey! 🧠🚀😂
+Hang around our [Getting Started](https://github.com/ttt246/Brain/wiki/Getting-Started) page to embark on your **RisingBrain** journey, and don't forget to buckle that metaphorical seatbelt, because we're in for a thrilling journey! 🧠🚀😂
 
 P.S. This is where we drop the mic. 🎤💫
 
