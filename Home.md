@@ -12,7 +12,7 @@ Well, we're glad you asked! Picture an AI-powered OS managing all your apps thro
 
 Ever thought you could command your OS as if you were Luke Skywalker wielding the Force? That's **RisingBrain** for you, a powerful blend of tech wizardry and good ol' convenience.
 
-Think Siri, Alexa and Google Assistant went to a party, and nine months later, we welcomed a super-smart AI baby that can control everything in your smartphone universe. 
+Think _Siri_, _Alexa _and _Google Assistant_ went to a party, and nine months later, we welcomed a super-smart AI baby that can control everything in your smartphone universe. 
 
 Okay, we did say we were fun 😜!
 
@@ -28,14 +28,6 @@ Whether you're a tech enthusiast eager to experience the future of operating sys
 
 **RisingBrain** boasts of features that transform daily tech interactions into fun, intuitive tasks:
 
-* 📱 Mobile Device Management: Using plugins as launchers, manage apps seamlessly.
-* 🌍 Whole New Browser Experience: Your web browser does all the work, controlled by extensions.
-* 🔗 Flexible APIs: Catering to Free and Plus Web API users, and supporting GPT-3.5, GPT-4, etc.
-* 🔍 Advanced Search: Integrated with mainstream engines and customized for additional sites.
-
-## Advancing through RisingBrain 👣
-
-A sneak peek into some of our functionalities gives us:
 * User-friendly Conversations: Chat with Rising AI and make it your personal assistant.
 * Smart Browsing: Automatically perform browser-based searches based on user input, without any additional effort.
 * Visual Search: Find the images you need using similar images or descriptive prompts.
@@ -43,19 +35,20 @@ A sneak peek into some of our functionalities gives us:
 * Manage Contacts: Organize your contacts using their name or number.
 * Browser Control: Command your browser to perform tasks like open tabs, search web, navigate pages, and more - all with your voice!
 
+## The RisingBrain Advantage 🚀
+
+Our project aims to change the way we think about and interact with complex software systems, bringing the power of machine learning to the fore. With **RisingBrain**, your AI can actively manage all apps through various plugins operating as OpenAI plugins or within our backend.
+
+So, buckle up dear user, Rise above the ordinary with **RisingBrain** and experience a new wave of AI-powered efficiency where your Operating System is more than just software - it's a smart, talking companion that makes handling technology a walk in the park! 🦾💡
+
+Life with **RisingBrain**? It's like having a simultaneous interpreter, personal secretary, and undercover superhero, rolled into one on your phone! Excited yet? 
+We sure are! Hang on tight, it's going to be a wild ride to the future of OS!
+
+Hang around our [Getting Started](https://slickgpt.vercel.app/link-to-page) page to embark on your **RisingBrain** journey, and don't forget to buckle that metaphorical seatbelt, because we're in for a thrilling journey! 🧠🚀😂
+p.s. This is where we drop the mic. 🎤💫
+
 > Dive deeper into our project across various platforms:
 > [GitHub Repository](https://github.com/ttt246/Brain) |
 > [Android Application](https://github.com/ttt246/Brain/tree/main/Android) |
 > [Browser Extension](https://github.com/ttt246/Brain/tree/main/Extension) |
 > [Apple Watch App](https://github.com/ttt246/Brain/tree/main/WatchApp)
-
-## Quick Start 🚀
-
-**RisingBrain** uses FastAPI for the backend. The guide for local setup is available in the README file. Requirements include a firebase project and Heroku API key for CI/CD deployments.
-
-## Contributing 🤝
-
-We encourage contributions to **RisingBrain**! 
-Fork the repository, clone it to your machine, make your changes, and request a pull! Be sure to follow the specific style and contribution guidelines for each project.
-
-Welcome to the **RisingBrain** community, where we're shaping the future of operating systems, one AI interaction at a time! Are you ready to take part in the OS revolution? 💻
