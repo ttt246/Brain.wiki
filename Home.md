@@ -12,7 +12,7 @@ Well, we're glad you asked! Picture an AI-powered OS managing all your apps thro
 
 Ever thought you could command your OS as if you were Luke Skywalker wielding the Force? That's **RisingBrain** for you, a powerful blend of tech wizardry and good ol' convenience.
 
-Think _Siri_, _Alexa _and _Google Assistant_ went to a party, and nine months later, we welcomed a super-smart AI baby that can control everything in your smartphone universe. 
+Think _**Siri**_, _**Alexa** _and _**Google Assistant**_ went to a party, and nine months later, we welcomed a super-smart AI baby that can control everything in your smartphone universe. 
 
 Okay, we did say we were fun 😜!
 
