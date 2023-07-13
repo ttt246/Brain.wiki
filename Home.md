@@ -6,6 +6,16 @@ Welcome, cybernauts, to the home of 🧠 RisingBrain 🧠, a revolutionary leap 
 
 **RisingBrain** is not just any ordinary Operating System (OS), it's a smart, assistive, communicative phenomenon that brings you, the user, right into the heart of the AI revolution. We're all about making your tech work for you - not the other way around!
 
+## What's the big deal? 🎉
+
+Well, we're glad you asked! Picture an AI-powered OS managing all your apps through fun, conversational interactions. 
+
+Ever thought you could command your OS as if you were Luke Skywalker wielding the Force? That's **RisingBrain** for you, a powerful blend of tech wizardry and good ol' convenience.
+
+Think Siri, Alexa and Google Assistant went to a party, and nine months later, we welcomed a super-smart AI baby that can control everything in your smartphone universe. 
+
+Okay, we did say we were fun 😜!
+
 ## What is RisingBrain? 🧐
 
 **RisingBrain** is a revolutionary project aiming to redefine the way we interact with complex software. We're integrating artificial intelligence into the very heart of operating systems. **RisingBrain** is the dawn of an era where an AI manages applications via interactive plugins, executed within our backend or as OpenAI plugins.
