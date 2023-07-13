@@ -40,7 +40,9 @@ Our design comprises of four pillars that hold this architectural beauty:
 * **Apple Watch App** : The chic accessory - the smart charm on your wrist. Let's you control your Android and enjoy AI chats without reaching for your phone.
 
 ## A Tour Around Functionalities 🎢
-### **Brain**: Powers the AI chat interface on the application, browser extension, and watch app. It's the production house where all the AI magic happens.
+### **Brain**
+
+_**Powers the AI chat interface on the application, browser extension, and watch app. It's the production house where all the AI magic happens.**_
 
 Our main backend, believed to have a higher IQ than a room full of rocket scientists. 
 
@@ -48,7 +50,9 @@ Our main backend, believed to have a higher IQ than a room full of rocket scient
 
 The Brain doesn't have a phobia of data transfers, be it a simple SMS, picture from your gallery, or browsing the internet, everything reaches you through the Brain. It essentially conducts the orchestra that is RisingBrain.
 
-### **Android Application**: Control your life (and apps) using AI through your Android smartphone. Browsing, Image Hunting, Instant Messaging, a Robotic Personal Assistant - you name it, our Android app has it.
+### **Android Application**
+
+_**Control your life (and apps) using AI through your Android smartphone. Browsing, Image Hunting, Instant Messaging, a Robotic Personal Assistant - you name it, our Android app has it.**_
 
 This Android application has built with MVVM architecture pattern. (Using Android Architecture Components).
 
@@ -64,7 +68,9 @@ It puts all humdrum operations on auto-pilot. Say you want to _"message George a
 
 The Brain up there does the work, but the android app is your handy interface.
 
-### **Browser Extension**: Adds exciting AI functionalities to your browser. You command, and it performs - opening tabs, sending emails, and even booking tables!
+### **Browser Extension**
+
+_**Adds exciting AI functionalities to your browser. You command, and it performs - opening tabs, sending emails, and even booking tables!**_
 
 Think of it as the Brain's long arm reaching out to your browser.🙄 
 
@@ -74,7 +80,9 @@ Imagine casually typing, _**"Open a new tab and search for the best pizza places
 
 Well, you don't have to imagine. It's real!
 
-### **Apple Watch App**: Offers the luxury of general chats with Rising AI, and smartphone functionalities right from your wrist! It even lets them prank call your friends; how exhilarating!
+### **Apple Watch App**
+
+_**Offers the luxury of general chats with Rising AI, and smartphone functionalities right from your wrist! It even lets them prank call your friends; how exhilarating!**_
 
 The Brain, the Android, the browser, and now your wrist. **RisingBrain** is everywhere you are! 
 
