@@ -45,7 +45,8 @@ Life with **RisingBrain**? It's like having a simultaneous interpreter, personal
 We sure are! Hang on tight, it's going to be a wild ride to the future of OS!
 
 Hang around our [Getting Started](https://slickgpt.vercel.app/link-to-page) page to embark on your **RisingBrain** journey, and don't forget to buckle that metaphorical seatbelt, because we're in for a thrilling journey! 🧠🚀😂
-p.s. This is where we drop the mic. 🎤💫
+
+P.S. This is where we drop the mic. 🎤💫
 
 > Dive deeper into our project across various platforms:
 > [GitHub Repository](https://github.com/ttt246/Brain) |
