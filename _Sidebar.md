@@ -1,7 +1,1 @@
-[[Home]]
-
-[[Getting Started]]
-
-[[Technical Overview]]
-
-[[Features Overview]]
+* 1-Home
