@@ -35,6 +35,27 @@ Whether you're a tech enthusiast eager to experience the future of operating sys
 * Manage Contacts: Organize your contacts using their name or number.
 * Browser Control: Command your browser to perform tasks like open tabs, search web, navigate pages, and more - all with your voice!
 
+## File Structure 📂
+
+```bash
+├── License
+├── READMD.md
+├── app.py
+├── requirements.txt
+├── runtime.txt
+├── Android
+│   ├── app
+│   │   ├── src
+│   │   │   ├── main
+│   │   │   │   ├── java/com/matthaigh27/chatgptwrapper
+│   │   │   │   ├── res
+│   ├── assets
+├── Brain
+├── Extension
+├── WatchApp
+├── sauce_tests
+```
+
 ## The RisingBrain Advantage 🚀
 
 Our project aims to change the way we think about and interact with complex software systems, bringing the power of machine learning to the fore. With **RisingBrain**, your AI can actively manage all apps through various plugins operating as OpenAI plugins or within our backend.
