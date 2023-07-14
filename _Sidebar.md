@@ -1,7 +1,7 @@
-[[Home 🏠]]
+[[Home]]
 
-[[Getting Started🚀]]
+[[Getting Started]]
 
-[[Technical Overview💻]]
+[[Technical Overview]]
 
-[[Features Overview🌟]]
+[[Features Overview]]
