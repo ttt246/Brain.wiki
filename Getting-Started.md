@@ -21,30 +21,6 @@ You've now successfully cloned our repository! You're on a roll!🔥
    ```bash
    cd Brain
    ```
-- And place your **firebase_credential.json** on the that directory.
-
-- The .env file is essential for any application configuration. Make sure to have it at the location:
-   ```bash
-   [Project Directory]/.env
-   ```
-
-   😏 As an alternative to using a **.env file**, if you're using a development environment such as **PyCharm**, setting up environment variables can be conveniently streamlined through PyCharm's built-in configurations. 
-
-   Here's a quick and easy step-by-step guide to set this up for **RisingBrain**:
-
-     * Click on the **Run** option on the menu bar, then select **Edit Configurations...** from the dropdown menu.
-
-     * On the pop-up screen that appears, click the + button (**Add New Configuration**), then select **FastAPI**.
-
-     * You should now see several fields to fill out. Here's what you'll need to do:
-       - **Name**: Enter any name you'd prefer for this configuration. For instance, "RisingBrain Configuration".
-       - **Application file**: Click the folder icon, navigate to your project directory, and select the app.py file residing in the Brain folder. It should look something like: `[project directory]/Brain/app.py` .
-       - Under the **Environment** section, provide the necessary environment variables in the **Environment variables** field. Don't forget to use the format: `VARIABLE_NAME=variable_value` . And for multiple environment variables, separate them by semicolons (;). You'll need to provide each one that's referenced in your code or <a href="https://github.com/ttt246/Brain/blob/main/Brain/README.md">Brain Readme</a>.
-       - **Working Directory**: Click on the folder icon, navigate to your project directory, and select the Brain folder. The path should look something like: `[project directory]/Brain`.
-     * Once you've filled out all the fields, hit the OK button. And with that, your environmental variables are all set in **PyCharm**!
-   
-   This way, you can have your environment variables neatly set up within your development **IDE**, helping you manage your project more efficiently.
-
 - Next, create the virtual environment.
    
    On Windows:
