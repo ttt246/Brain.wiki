@@ -40,20 +40,47 @@ Whether you're a tech enthusiast eager to experience the future of operating sys
 ```bash
 ├── License
 ├── READMD.md
-├── app.py
-├── requirements.txt
-├── runtime.txt
-├── Android
+├── app.py - The main Python file to run your application which contains the core logic of your project.
+├── requirements.txt - Lists all Python dependencies your project requires to run smoothly.
+├── runtime.txt - Specifies the Python version that your project runs on.
+├── Android - This folder includes everything you need to run the Android app.
 │   ├── app
 │   │   ├── src
-│   │   │   ├── main
+│   │   │   ├── main - Contains the main code for the Android application including Java classes and resources.
 │   │   │   │   ├── java/com/matthaigh27/chatgptwrapper
 │   │   │   │   ├── res
-│   ├── assets
-├── Brain
-├── Extension
-├── WatchApp
-├── sauce_tests
+│   ├── assets - Directory for storing raw asset files like images, audio, etc.
+├── Brain - Encapsulates the main backend code.
+│   ├── asset - Directory for storing raw asset files like images, audio, etc.
+│   ├── src - Command parsing, firebase access, model definitions, router for API endpoints and services, etc directory.
+│   │   ├── command
+│   │   ├── commom
+│   │   ├── firebase
+│   │   ├── model
+│   │   ├── rising_plugin
+│   │   ├── router
+│   │   ├── service
+│   │   ├── static
+├── Extension - Houses the code for your browser extension.
+│   ├── package.json
+│   ├── src - Repository for your extension’s JavaScript, HTML, CSS, and image files.
+│   │   ├── assets
+│   │   ├── containers
+│   │   ├── pages
+│   ├── utils - Stores utility scripts that provide common functionality throughout multiple functions in your extension.
+│   │   ├── build.js
+│   │   ├── env.js
+│   │   ├── webserver.js
+├── WatchApp - Acts as the repository for your Apple Watch app.
+│   ├── WatchApp Watch App - Includes all the components, pages, and resources of your Apple Watch application.
+│   │   ├── MainView.swift
+│   │   ├── Assets.xcassets
+│   │   ├── Components
+│   │   ├── Pages
+│   │   ├── Values
+│   ├── WatchApp Watch AppTests - Contains the unit tests for your Watch app's code.
+│   ├── WatchApp Watch AppUITests - Contains the UI level testing for your Watch app.
+├── sauce_tests - Contains test scripts for the popular cross-browser testing platform, Sauce Labs.
 ```
 
 ## The RisingBrain Advantage 🚀
