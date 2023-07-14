@@ -37,7 +37,7 @@ Whether you're a tech enthusiast eager to experience the future of operating sys
 
 ## File Structure 📂
 
-```bash
+```
 ├── License
 ├── READMD.md
 ├── app.py - The main Python file to run your application which contains the core logic of your project.
